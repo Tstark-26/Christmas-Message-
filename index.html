@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102c23">
+<meta name="description" content="A little gift of Christmas joy from Alexander. Unwrap a greeting made just for you.">
+<meta property="og:type" content="website"><meta property="og:title" content="A little Christmas magic 🎁 — from Alexander">
+<meta property="og:description" content="This isn't an ordinary Christmas greeting. There's a little gift waiting for you inside.">
+<meta property="og:image" content="/status.jpg">
+<title>A little Christmas magic · Alexander</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Ctext x='4' y='64' font-size='65'%3E%F0%9F%8E%81%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<header class="top"><a class="brand" href="./" aria-label="A little Christmas magic, home"><span class="brand-star">✦</span> Christmas magic</a><button class="sound" id="soundBtn" type="button" aria-label="Play Christmas music" hidden><span aria-hidden="true" id="soundIcon">♫</span><span id="soundText">Music off</span></button></header>
+<main id="main">
+<section class="landing" id="landing">
+  <div class="scene" aria-hidden="true"><div class="scene-inner"><div class="scene-shade"></div><div class="scene-text"><span>FROM ALEXANDER, WITH LOVE</span><strong>Something good<br>is waiting for you.</strong></div></div></div>
+  <div class="welcome">
+    <div class="kicker"><span>✦</span> CHRISTMAS DAY • 2026</div>
+    <h1>A little gift.<br><em>A lot of love.</em></h1>
+    <p class="intro">Out of all the people who could be reading this, I'm glad it's you. This Christmas, I wanted to give you something a little different.</p>
+    <form id="greetingForm" autocomplete="off">
+      <label for="name">What should I call you?</label>
+      <input id="name" name="name" maxlength="40" placeholder="Your name or nickname" autocomplete="given-name">
+      <fieldset><legend>How do we know each other?</legend>
+        <div class="choice-grid" id="relation">
+          <label><input type="radio" name="relation" value="friend" checked><span>🤗 Friend</span></label>
+          <label><input type="radio" name="relation" value="family"><span>❤️ Family</span></label>
+          <label><input type="radio" name="relation" value="colleague"><span>🤝 Colleague</span></label>
+          <label><input type="radio" name="relation" value="teacher"><span>🌟 Mentor</span></label>
+          <label><input type="radio" name="relation" value="student"><span>🎓 Student</span></label>
+          <label><input type="radio" name="relation" value="guest"><span>✨ Just visiting</span></label>
+        </div>
+      </fieldset>
+      <fieldset><legend>What would you love a little more of?</legend>
+        <div class="mood-grid" id="mood">
+          <label><input type="radio" name="mood" value="joy" checked><span>Joy</span></label>
+          <label><input type="radio" name="mood" value="peace"><span>Peace</span></label>
+          <label><input type="radio" name="mood" value="hope"><span>Hope</span></label>
+          <label><input type="radio" name="mood" value="courage"><span>Courage</span></label>
+          <label><input type="radio" name="mood" value="love"><span>Love</span></label>
+        </div>
+      </fieldset>
+      <button class="primary" type="submit"><span>🎁</span> Unwrap my Christmas gift</button>
+      <p class="privacy">No login. Your name stays on this device.</p>
+    </form>
+  </div>
+</section>
+<section class="reveal" id="reveal" hidden>
+  <div class="postcard" id="card" tabindex="-1">
+    <div class="card-art" aria-hidden="true"><span>✦</span><span>✧</span><span>✦</span></div>
+    <div class="kicker gold">FROM ALEXANDER • CHRISTMAS 2026</div>
+    <p class="small-greeting" id="cardIntro"></p>
+    <h2 id="cardName"></h2>
+    <p class="blessing" id="cardTitle"></p>
+    <div class="star-rule" aria-hidden="true">✧</div>
+    <p class="letter" id="cardMessage"></p>
+    <p class="letter" id="cardWish"></p>
+    <p class="signature">With warmth and love,<br><strong>Alexander Njuguna</strong></p>
+    <div class="footer-card">MERRY CHRISTMAS <span>✦</span> HAPPY 2027</div>
+  </div>
+  <section class="wish-panel">
+    <div class="wish-copy">
+      <div class="kicker">ONE MORE LITTLE SURPRISE</div>
+      <h3>Light a wish for 2027.</h3>
+      <p>Choose a star. Whatever it brings, carry it into the new year.</p>
+    </div>
+    <div class="wish-stars" role="group" aria-label="Choose a star">
+      <button class="wish-star" aria-label="Reveal wish one">✦</button>
+      <button class="wish-star" aria-label="Reveal wish two">✦</button>
+      <button class="wish-star" aria-label="Reveal wish three">✦</button>
+    </div>
+    <div id="starMessage" class="star-message" aria-live="polite" hidden></div>
+  </section>
+  <section class="keep-panel"><h3>Keep the magic going.</h3><p>Save your greeting or pass the joy on to someone else.</p>
+    <div class="actions"><button class="primary" id="downloadBtn">Save my personal card</button><button class="secondary" id="shareBtn">Share the Christmas magic</button><button class="textbutton" id="restartBtn">Open another gift</button></div>
+    <p class="status" id="downloadStatus" role="status"></p>
+  </section>
+</section>
+</main>
+<footer><span>Made with love, for everyone who crossed my path.</span><span>Alexander Njuguna · Kenya</span></footer>
+<audio id="music" preload="none" loop></audio>
+<div class="confetti" id="confetti" aria-hidden="true"></div>
+<script src="main.js"></script>
+</body></html>
